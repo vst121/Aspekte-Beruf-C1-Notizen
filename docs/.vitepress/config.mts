@@ -4,7 +4,7 @@ export default defineConfig({
   lang: 'de-DE',
   title: 'Aspekte Beruf C1 – Lernnotizen',
   description: 'Wortschatz, Grammatik und Redemittel nach Kapiteln',
-  // base: '/REPO_NAME/',
+  base: '/Aspekte-Beruf-C1-Notizen/',
 
   themeConfig: {
     search: {
