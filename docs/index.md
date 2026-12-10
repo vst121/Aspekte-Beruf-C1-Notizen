@@ -14,7 +14,7 @@ hero:
       link: /kapitel-02/01-wortschatz
 
 features:
-  - title: Kapitel 1 – Kommunikation im Beruf
+  - title: Kapitel 1 – Alles neu
     details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
     link: /kapitel-01/01-wortschatz
   - title: Kapitel 2 – Wir bleiben im Gespräch

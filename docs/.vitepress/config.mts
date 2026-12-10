@@ -19,7 +19,7 @@ export default defineConfig({
 
     sidebar: [
     {
-        text: 'Kapitel 1: Kommunikation im Beruf',
+        text: 'Kapitel 1: Alles neu',
         collapsed: false,
         items: [
         { text: '1. Wortschatz & Kollokationen', link: '/kapitel-01/01-wortschatz' },
