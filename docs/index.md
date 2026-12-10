@@ -4,17 +4,20 @@ layout: home
 hero:
   name: "Aspekte Beruf C1"
   text: "Lernnotizen nach Kapiteln"
-  tagline: "Wortschatz, Grammatik, Redemittel und Prüfungstraining"
+  tagline: "Direkter Einstieg in die Kapitel"
   actions:
     - theme: brand
-      text: Kapitel 1 öffnen
+      text: Kapitel 1
       link: /kapitel-01/01-wortschatz
+    - theme: alt
+      text: Kapitel 2
+      link: /kapitel-02/01-wortschatz
 
 features:
-  - title: Wortschatz & Kollokationen
-    details: Zentrale Fachbegriffe, Nomen-Verb-Verbindungen und Beispiele aus dem Kapitel.
-  - title: Grammatik
-    details: Regeln, Konnektoren und Strukturen mit klaren Beispielsätzen.
-  - title: Redemittel & Training
-    details: Formulierungen für den Berufsalltag und gezielte Übungen.
+  - title: Kapitel 1 – Kommunikation im Beruf
+    details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
+    link: /kapitel-01/01-wortschatz
+  - title: Kapitel 2 – Wir bleiben im Gespräch
+    details: Wortschatz, Grammatik, Redemittel und Prüfungstraining.
+    link: /kapitel-02/01-wortschatz
 ---
