@@ -1,4 +1,4 @@
-# Kapitel 1 – Grammatik (telc Deutsch Beruf C1)
+# Kapitel 1 – Grammatik
 
 ## 1. Konnektoren: Bedingung, Ausnahme und Folge
 
@@ -42,7 +42,7 @@ Die Präfixe **durch-**, **über-**, **um-**, **unter-** und **wider-** können 
 
 ---
 
-## 3. Kurzer Check für Sprachbausteine (C1)
+## 3. Wichtige Prüfregeln
 1. Nach einem Komma mit *es sei denn* oder *sonst*: Verbposition prüfen (meist Hauptsatzstruktur).
 2. Nach *außer wenn*: Verb ans Ende des Nebensatzes setzen.
 3. Im Partizip II (*Partizip Perfekt*): Erst prüfen, ob das Präfix betont ist (*ge-* setzen) oder unbetont (*ge-* weglassen).
