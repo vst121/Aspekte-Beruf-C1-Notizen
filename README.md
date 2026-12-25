@@ -2,6 +2,11 @@
 
 Strukturierte Lernnotizen zu **Aspekte Beruf C1** (Wortschatz, Grammatik, Redemittel und Training), aufgebaut als statische Dokumentationsseite mit **VitePress**.
 
+## Online-Aufruf
+
+Die veröffentlichte Version ist unter folgender Adresse verfügbar:
+
+https://vst121.github.io/Aspekte-Beruf-C1-Notizen/
 ## Projektstruktur
 
 ```text
