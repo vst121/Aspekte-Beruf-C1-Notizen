@@ -2,62 +2,62 @@
 
 ## 1. Ein Personalgespräch führen
 * **Aufgaben und Erfolge nennen:**
-  * *Zu meinen Aufgaben gehört ...*[cite: 7]
-  * *Zusätzlich habe ich ... übernommen / bewältigt.*[cite: 7]
-  * *Im letzten Monat habe ich ... erfolgreich abgeschlossen.*[cite: 7]
+  * *Zu meinen Aufgaben gehört ...*
+  * *Zusätzlich habe ich ... übernommen / bewältigt.*
+  * *Im letzten Monat habe ich ... erfolgreich abgeschlossen.*
 * **Ziele nennen:**
-  * *In drei Jahren sehe ich mich ...*[cite: 7]
-  * *Ich wäre gern mehr im Bereich ... tätig.*[cite: 7]
-  * *Ich würde gern zu / nach ... wechseln.*[cite: 7]
+  * *In drei Jahren sehe ich mich ...*
+  * *Ich wäre gern mehr im Bereich ... tätig.*
+  * *Ich würde gern zu / nach ... wechseln.*
 * **Probleme ansprechen:**
-  * *Ich habe Schwierigkeiten mit ...*[cite: 7]
-  * *Ich finde es immer wieder ärgerlich, dass ...*[cite: 7]
-  * *Es stört mich, dass ...*[cite: 7]
+  * *Ich habe Schwierigkeiten mit ...*
+  * *Ich finde es immer wieder ärgerlich, dass ...*
+  * *Es stört mich, dass ...*
 * **Wünsche äußern:**
-  * *Wäre es möglich, dass ...?*[cite: 7]
-  * *Könnte ich vielleicht ...?*[cite: 7]
-  * *Ich fände es gut, wenn ...*[cite: 7]
+  * *Wäre es möglich, dass ...?*
+  * *Könnte ich vielleicht ...?*
+  * *Ich fände es gut, wenn ...*
 
 ## 2. Arbeitsaufträge annehmen, ablehnen oder zurückgeben
-* **Annehmen:** *Klar, das mache ich gerne.*[cite: 7]
-* **Ablehnen:** *Das geht leider nicht, das schaffe ich zeitlich nicht.*[cite: 7]
+* **Annehmen:** *Klar, das mache ich gerne.*
+* **Ablehnen:** *Das geht leider nicht, das schaffe ich zeitlich nicht.*
 * **Übernommene Aufgaben abgeben / Kapazitäten klären:**
-  * *Leider schaffe ich es doch nicht.*[cite: 6]
-  * *Ich habe mir alles genau angesehen und fühle mich überfordert.*[cite: 6]
-  * *Es tut mir leid, aber ich muss mein Angebot zurückziehen.*[cite: 6]
-  * *Ich habe den Aufwand unterschätzt / die Arbeitsmenge falsch eingeschätzt / nicht genug Kapazitäten.*[cite: 6]
-  * *Können wir noch einmal darüber sprechen / eine andere Lösung finden / die Kapazitäten neu verteilen?*[cite: 6]
+  * *Leider schaffe ich es doch nicht.*
+  * *Ich habe mir alles genau angesehen und fühle mich überfordert.*
+  * *Es tut mir leid, aber ich muss mein Angebot zurückziehen.*
+  * *Ich habe den Aufwand unterschätzt / die Arbeitsmenge falsch eingeschätzt / nicht genug Kapazitäten.*
+  * *Können wir noch einmal darüber sprechen / eine andere Lösung finden / die Kapazitäten neu verteilen?*
 
 ## 3. Ein Meeting moderieren und daran teilnehmen
 * **Begrüßen und organisieren:**
-  * *Schön, dass Sie alle da sind.*[cite: 4]
-  * *Vorab bitte ich alle, die Kamera anzuschalten / die Handys auszuschalten / ...*[cite: 4]
-  * *Wer übernimmt heute das Protokoll?*[cite: 4]
+  * *Schön, dass Sie alle da sind.*
+  * *Vorab bitte ich alle, die Kamera anzuschalten / die Handys auszuschalten / ...*
+  * *Wer übernimmt heute das Protokoll?*
 * **Wort erteilen und strukturieren:**
-  * *Ich übergebe das Wort an ... / ... hat das Wort.*[cite: 4]
-  * *Als Nächstes steht ... auf der Tagesordnung.*[cite: 4]
-  * *Ich schlage vor, dass wir Punkt ... vorziehen / verschieben / in einem separaten Meeting besprechen.*[cite: 4]
+  * *Ich übergebe das Wort an ... / ... hat das Wort.*
+  * *Als Nächstes steht ... auf der Tagesordnung.*
+  * *Ich schlage vor, dass wir Punkt ... vorziehen / verschieben / in einem separaten Meeting besprechen.*
 * **Zusammenfassen und abschließen:**
-  * *Dann nehmen wir also ins Protokoll auf, dass ...*[cite: 4]
-  * *Ich würde folgendermaßen zusammenfassen: ...*[cite: 4]
-  * *Danke für den guten Austausch / für Ihren Input / für die rege Beteiligung.*[cite: 4]
+  * *Dann nehmen wir also ins Protokoll auf, dass ...*
+  * *Ich würde folgendermaßen zusammenfassen: ...*
+  * *Danke für den guten Austausch / für Ihren Input / für die rege Beteiligung.*
 * **Sich zu Wort melden und Widerspruch äußern:**
-  * *Dazu habe ich eine Frage: ...*[cite: 4]
-  * *Das habe ich nicht ganz verstanden.*[cite: 4]
-  * *Da bin ich anderer Meinung.*[cite: 4]
-  * *Damit habe ich ein Problem.*[cite: 4]
+  * *Dazu habe ich eine Frage: ...*
+  * *Das habe ich nicht ganz verstanden.*
+  * *Da bin ich anderer Meinung.*
+  * *Damit habe ich ein Problem.*
 
 ## 4. Stellungnahme verfassen und Konflikte konstruktiv lösen
 * **Vor- und Nachteile nennen:**
-  * *... ist ein großer / riesiger Vorteil / Nachteil.*[cite: 3]
-  * *... würde keinen Mehrwert bringen, denn ...*[cite: 3]
-  * *Auf der einen Seite ..., auf der anderen Seite ...*[cite: 3]
+  * *... ist ein großer / riesiger Vorteil / Nachteil.*
+  * *... würde keinen Mehrwert bringen, denn ...*
+  * *Auf der einen Seite ..., auf der anderen Seite ...*
 * **Eigenen Standpunkt darlegen, Beispiele anführen und Fazit ziehen:**
-  * *Meines Erachtens ist ... am besten.*[cite: 3]
-  * *Das kann man beispielsweise an ... sehen.*[cite: 3]
-  * *Aus den genannten Gründen empfehle ich Ihnen ...*[cite: 3]
-  * *Schlussendlich komme ich zu dem Ergebnis, dass ...*[cite: 3]
+  * *Meines Erachtens ist ... am besten.*
+  * *Das kann man beispielsweise an ... sehen.*
+  * *Aus den genannten Gründen empfehle ich Ihnen ...*
+  * *Schlussendlich komme ich zu dem Ergebnis, dass ...*
 * **Konflikte entschärfen und klären:**
-  * *Ich wollte dich nicht beleidigen. Ich fand nur das Ergebnis nicht so gut.*[cite: 3]
-  * *Ich wollte dir konstruktiv weiterhelfen und habe es vielleicht unklar formuliert.*[cite: 3]
-  * *Hm, dann lass uns noch mal in Ruhe darüber sprechen.*[cite: 3]
+  * *Ich wollte dich nicht beleidigen. Ich fand nur das Ergebnis nicht so gut.*
+  * *Ich wollte dir konstruktiv weiterhelfen und habe es vielleicht unklar formuliert.*
+  * *Hm, dann lass uns noch mal in Ruhe darüber sprechen.*
