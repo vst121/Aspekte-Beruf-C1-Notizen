@@ -1,13 +1,13 @@
-# Kapitel 4 – Prüfungstraining
+# Kapitel 5 – Prüfungstraining
 
-## 1. Schwerpunkte aus Kapitel 4
-* **Leseverstehen und Protokolle:** Besprechungsprotokolle (z. B. zu Beschwerdemanagement, Gleitzeit/Kernarbeitszeit und Stellenausschreibung) sowie Texte zu Qualitätssicherung präzise erfassen[cite: 18, 22].
-* **Hörverstehen und Störungen:** Technische Störungen, Reklamationen und Rücksprachen mit Kundinnen, Kunden oder Technikteams strukturiert notieren[cite: 16, 18, 19].
-* **Sprachbausteine:** Temporale Konnektoren sowie Nominalisierung und Verbalisierung von Temporalsätzen und Futur I / Futur II für Vermutungen sicher einsetzen[cite: 16, 19, 21].
-* **Schreiben (E-Mails, Rückmeldungen und Zusammenfassungen):** Störungen, Alternativvorschläge und Diskussionsergebnisse klar, sachlich und adressatengerecht schriftlich festhalten[cite: 17, 19, 20].
-* **Sprechen (Entschuldigung, Konfliktlösung und Diskussionsmoderation):** Fehler konstruktiv ansprechen, Verständnis zeigen, Alternativen abwägen und Gruppendiskussionen zielführend moderieren[cite: 16, 17, 20].
+## 1. Schwerpunkte aus Kapitel 5
+* **Leseverstehen und Kundenkommunikation:** Interviews, Produktbeschreibungen und Pitch-Tipps gezielt nach Kernaussagen, Nutzenargumenten und Gestaltungsregeln auswerten[cite: 24, 25, 28].
+* **Hörverstehen und Telefonnotizen:** Anrufe, Produktpräsentationen und Interviews strukturiert erfassen (Anlass, Kontaktdaten, To-dos, Kernaussagen)[cite: 25, 26, 27].
+* **Sprachbausteine:** Negative Konsekutivsätze sowie Nominalisierung und Verbalisierung von Konzessiv- und Finalsätzen sicher anwenden[cite: 24, 26, 29].
+* **Schreiben (Produktinfo und Gesprächszusammenfassung):** Angebote, Vorzüge und nächste Schritte klar, knapp und zielgruppengerecht formulieren[cite: 25, 26, 27].
+* **Sprechen (Produktpräsentation, Pitch und Small Talk):** Geschäftsideen und Grafiken überzeugend vorstellen, auf Rückfragen eingehen und professionellen Small Talk führen[cite: 25, 27, 28, 29].
 
 ## 2. Übungsaufgaben zum Kapitel
-1. **Schreiben – E-Mail an die Vorgesetzte / den Vorgesetzten:** Fassen Sie die wichtigsten Punkte einer Teamdiskussion (z. B. zum Thema *Kernarbeitszeit* oder *Qualitätssicherung*) kurz zusammen, nennen Sie Vor- und Nachteile und formulieren Sie einen konkreten Alternativvorschlag[cite: 17].
-2. **Schreiben – Reaktion auf eine Störung / Reklamation:** Verfassen Sie eine kurze Antwort auf eine Kunden- oder Teamnachricht zu einem technischen Problem oder Lieferengpass[cite: 16, 19, 20]. Äußern Sie eine Vermutung (mit *Futur I* oder *Futur II*) und nennen Sie die nächsten Schritte[cite: 16, 19].
-3. **Sprechen – Diskussion / Moderation (ca. 3 Minuten):** Moderieren oder führen Sie ein kurzes Gespräch über eine betriebliche Regelung (z. B. *Kernarbeitszeit* oder *Umgang mit Fehlern*)[cite: 16, 17]. Nutzen Sie mindestens zwei Wendungen zum Abwägen von Vor- und Nachteilen sowie eine temporale Nominalisierung oder Verbalisierung[cite: 16, 17, 21].
+1. **Schreiben – Produkt- oder Servicebeschreibung (ca. 120–150 Wörter):** Stellen Sie ein Produkt oder einen digitalen Service in drei Teilen vor: Produktbeschreibung, Vorteile und Einsatzbereich[cite: 25]. Verwenden Sie mindestens einen Finalsatz (*um ... zu* oder *zur + Dativ*)[cite: 26, 29].
+2. **Sprechen / Pitch (ca. 1–2 Minuten):** Präsentieren Sie eine Geschäftsidee für Investorinnen und Investoren (Idee, Zielgruppe, Nutzen und Alleinstellungsmerkmal) und bauen Sie eine kurze Grafik- oder Zahlenformulierung ein[cite: 27, 28].
+3. **Sprachbausteine – Umformung:** Formen Sie je einen Satz mit *obwohl* in *trotz + Genitiv* und einen Finalsatz mit *damit* in *zur + Dativ* um[cite: 26, 29].
